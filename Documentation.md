@@ -1,3 +1,9 @@
+## Table of Content
+
+- [Generate license](#generate-license)
+- [Activate license](#activate-license)
+- [Inactivate license](#inactivate-license)
+
 ## Generate license
 
 **Sample request**
