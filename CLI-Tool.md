@@ -1,4 +1,4 @@
-You can manage your licenses with the `f-cli` command tool easily. See the details below:
+You can manage your license keys with the `f-cli` command tool easily. See the details below:
 
 ```
 f-cli is the terminal tool for f-license
