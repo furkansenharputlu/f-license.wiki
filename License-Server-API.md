@@ -5,7 +5,7 @@
 - [Get license](#get-license)
 - [Activate license](#activate-license)
 - [Inactivate license](#inactivate-license)
-- [Deleted license](#deleted-license)
+- [Delete license](#delete-license)
 
 ## Generate license
 
