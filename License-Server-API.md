@@ -12,7 +12,7 @@
 **Sample request**
 
 ```
-POST /admin/generate HTTP/1.1
+POST /admin/licenses HTTP/1.1
 Host: localhost:4242
 Content-Type: application/json
 Authorization: admin123
@@ -42,7 +42,7 @@ Authorization: admin123
 **Sample request**
 
 ```
-POST /admin/verify HTTP/1.1
+POST /license/verify HTTP/1.1
 Host: localhost:4242
 Content-Type: application/x-www-form-urlencoded
 Authorization: admin123
@@ -64,7 +64,7 @@ token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.bnVsbA.BF4LHTey6WwVbYuKSP_kyfeB2-PZPE
 **Sample request**
 
 ```
-GET /admin/{id} HTTP/1.1
+GET /admin/licenses/{id} HTTP/1.1
 Host: localhost:4242
 Authorization: admin123
 ```
@@ -89,7 +89,7 @@ Authorization: admin123
 **Sample request**
 
 ```
-PUT /admin/activate/{id} HTTP/1.1
+PUT /admin/licenses/{id}/activate HTTP/1.1
 Host: localhost:4242
 Authorization: admin123
 ```
@@ -107,7 +107,7 @@ Authorization: admin123
 **Sample request**
 
 ```
-PUT /admin/inactivate/{id} HTTP/1.1
+PUT /admin/licenses/{id}/inactivate HTTP/1.1
 Host: localhost:4242
 Authorization: admin123
 ```
@@ -125,7 +125,7 @@ Authorization: admin123
 **Sample request**
 
 ```
-PUT /admin/delete/{id} HTTP/1.1
+DELETE /admin/licenses/{id}/delete HTTP/1.1
 Host: localhost:4242
 Authorization: admin123
 ```
