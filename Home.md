@@ -4,4 +4,5 @@ Welcome to the f-license wiki!
 
 ## Contents
 - [License Server API](https://github.com/furkansenharputlu/f-license/wiki/License-Server-API)
+- [CLI Tool](https://github.com/furkansenharputlu/f-license/wiki/CLI-Tool)
 - [SSL Enabling](https://github.com/furkansenharputlu/f-license/wiki/SSL-Enabling)
