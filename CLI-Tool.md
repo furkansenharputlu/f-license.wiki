@@ -24,7 +24,6 @@ Use "f-cli [command] --help" for more information about a command.
 ### Example usage
 
 1. Create a `license.json` file like below:
-
 ```
 {
   "type": "Trial",
@@ -42,26 +41,23 @@ Use "f-cli [command] --help" for more information about a command.
 ```
 
  It will return license `id` and `token`:
-
 ```
 INFO[0000] License successfully generated               
 ID: 5e97921c853c5a8c7c4a6c66
 Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZGRyZXNzIjoiSXN0YW5idWwsIFR1cmtleSIsInVzZXJuYW1lIjoiRnVya2FuIn0.jp_s-Ycso-Dtb65cjsz5Q0FID0hNd2VNE5EkccJZUIE
-
 ```
 
 3. Verify the generated license key whether it is valid by running:
-
- `./f-cli verify eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZGRyZXNzIjoiSXN0YW5idWwsIFR1cmtleSIsInVzZXJuYW1lIjoiRnVya2FuIn0.jp_s-Ycso-Dtb65cjsz5Q0FID0hNd2VNE5EkccJZUIE`
+```
+ ./f-cli verify eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhZGRyZXNzIjoiSXN0YW5idWwsIFR1cmtleSIsInVzZXJuYW1lIjoiRnVya2FuIn0.jp_s-Ycso-Dtb65cjsz5Q0FID0hNd2VNE5EkccJZUIE
+```
 
 It will return a boolean whether license is valid:
-
 ```
 true
 ```
 
 4. Delete the license key by running:
-
 ```
 ./f-cli delete 5e97921c853c5a8c7c4a6c66
 ```
