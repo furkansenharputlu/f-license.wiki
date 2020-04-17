@@ -27,6 +27,7 @@ Use "f-cli [command] --help" for more information about a command.
 ```
 {
   "type": "Trial",
+  "alg": "HS256",
   "claims": {
     "username": "Furkan",
     "address": "Istanbul, Turkey"
